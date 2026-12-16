@@ -1,0 +1,23 @@
+# Derleme çıktıları
+*.exe
+*.o
+*.obj
+*.out
+build/
+.vs/
+*.user
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Programın isteğe bağlı oluşturduğu çıktılar
+olcekleme_sonuclari.csv
+
+# Linux'ta uzantısız oluşan programlar
+cpp/rota
+cpp/test
+cpp/ui
+cpp/via
+cpp/compare_routes

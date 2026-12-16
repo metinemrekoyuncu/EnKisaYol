@@ -1,0 +1,39 @@
+﻿MTM4661 • Kaynaklar ve deneyler • 16 Aralık 2026
+
+PowerShell ile ZIP dosyasını çıkardığınız klasörde çalışın. Orijinal ölçümleri saklamak için deneyleri bir kopyada tekrarlayın. Dosya yolları arşivin kök klasörüne göre verilmiştir.
+
+C++17 • Windows / MinGW-w64
+cd cpp
+chcp 65001
+g++ -std=c++17 -O2 -c Graph.cpp PathFinder.cpp RouteManager.cpp TextUtils.cpp ConsoleIO.cpp ConsoleUI.cpp
+g++ -std=c++17 -O2 *.o main.cpp -lpsapi -o rota.exe
+.\rota.exe
+g++ -std=c++17 -O2 *.o test_stage4.cpp -lpsapi -o test.exe
+.\test.exe
+g++ -std=c++17 -O2 *.o ui_exp.cpp -lpsapi -o ui.exe
+.\ui.exe
+g++ -std=c++17 -O2 *.o via.cpp -lpsapi -o via.exe
+.\via.exe
+
+Python • CPython 3.10.11
+cd ../python
+python -X utf8 main.py
+python -X utf8 -m unittest
+python -X utf8 demo.py
+python -X utf8 ui_exp.py
+python -X utf8 via.py
+
+İki dilin ölçüm deneyi • Windows, g++ ve Python
+python -X utf8 benchmark.py
+python -X utf8 grafik.py
+
+Grafik betiği matplotlib kullanır. benchmark.py geçici CSV ağlarını üretir, cpp_reference altındaki C++ arama motorunu ve worker.cpp programını derler. Graph ve PathFinder dosyaları cpp klasöründeki güncel kaynaklarla aynıdır. ozet.py aritmetik ortalamaları hesaplar. Sonuçlar python/sonuclar altındadır. ui_exp ölçümleri arayuz.csv dosyasında yer alır. via programları Kütahya örneğini, C++ ui_exp ise diğer dört rota sorgusunu da doğrular.
+
+Ana veri dosyaları cpp/data/turkiye.csv ve python/data/sehirler.csv dosyalarıdır. cpp/data/sehirler.csv küçük örnektir. İki uygulamada da tüm etaplarda aynı kullanıcı kısıtları geçerlidir. Önceki etapta geçilen bir şehir yeniden kullanılabilir.
+
+Ara duraklı rotaları iki dilde karşılaştırmak için ZIP kökünden çalıştırın.
+cd cpp
+g++ -std=c++17 -O2 Graph.cpp PathFinder.cpp RouteManager.cpp compare_routes.cpp -lpsapi -o compare_routes.exe
+python -B -X utf8 ../python/compare_routes.py
+
+Dijkstra ve A* için algoritma başına 6.571 sonuç eşleşmelidir. Her testte erişilebilirlik, toplam mesafe, ziyaret sayısı ve şehir dizisi karşılaştırılır. İstanbul → Kütahya → Ankara 793 km olmalıdır. Çıktı python/sonuclar/ara_durak.txt içindedir.
