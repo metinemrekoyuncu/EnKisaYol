@@ -1,0 +1,26 @@
+kaynak,hedef,mesafe_km
+# Örnek veri: komşu iller arası YAKLAŞIK karayolu mesafeleri (km)
+İstanbul,Kocaeli,100
+İstanbul,Tekirdağ,135
+Tekirdağ,Edirne,140
+Tekirdağ,Çanakkale,190
+Kocaeli,Sakarya,40
+Kocaeli,Bursa,130
+Sakarya,Düzce,75
+Sakarya,Bilecik,100
+Düzce,Bolu,45
+Bolu,Ankara,190
+Bursa,Bilecik,95
+Bursa,Balıkesir,150
+Bilecik,Eskişehir,80
+Eskişehir,Ankara,235
+Eskişehir,Kütahya,80
+Kütahya,Afyonkarahisar,100
+Afyonkarahisar,Konya,225
+Afyonkarahisar,Uşak,115
+Ankara,Konya,260
+Çanakkale,Balıkesir,195
+Balıkesir,İzmir,175
+Balıkesir,Manisa,140
+İzmir,Manisa,40
+Manisa,Uşak,160

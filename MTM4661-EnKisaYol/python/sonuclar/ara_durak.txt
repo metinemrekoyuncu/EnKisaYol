@@ -1,0 +1,4 @@
+dijkstra 793.0 40 İstanbul -> Yalova -> Bilecik -> Kütahya -> Bilecik -> Sakarya -> Bolu -> Ankara
+dijkstra 6571 eşleşme
+astar 793.0 11 İstanbul -> Yalova -> Bilecik -> Kütahya -> Bilecik -> Sakarya -> Bolu -> Ankara
+astar 6571 eşleşme
